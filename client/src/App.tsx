@@ -217,13 +217,15 @@ const App: React.FC = () => {
 
             <div className="flex flex-col gap-1 sm:col-span-2 md:col-span-1">
               <label className="text-[10px] uppercase tracking-wider font-bold text-gray-400 ml-2">Category</label>
-              <input 
-                type="text"
+              <select 
                 value={newTaskCategory}
                 onChange={(e) => setNewTaskCategory(e.target.value)}
-                placeholder="General"
                 className="bg-white/50 border border-black/5 rounded-lg sm:rounded-xl px-3 py-2.5 text-sm focus:outline-none min-h-[44px]"
-              />
+              >
+                <option value="General">General</option>
+                <option value="Work">Work</option>
+                <option value="Personal">Personal</option>
+              </select>
             </div>
           </div>
         </motion.form>
@@ -308,13 +310,15 @@ const App: React.FC = () => {
                         </div>
                         <div className="flex flex-col gap-1">
                           <label className="text-[9px] uppercase font-bold text-gray-400 ml-1">Category</label>
-                          <input 
-                            type="text"
+                          <select 
                             value={editTaskData.category}
                             onChange={(e) => setEditTaskData({ ...editTaskData, category: e.target.value })}
-                            placeholder="Category"
                             className="bg-white/50 border border-black/10 rounded-lg px-3 py-2 text-sm focus:outline-none min-h-[40px]"
-                          />
+                          >
+                            <option value="General">General</option>
+                            <option value="Work">Work</option>
+                            <option value="Personal">Personal</option>
+                          </select>
                         </div>
                       </div>
                     </div>
